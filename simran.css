@@ -1,0 +1,81 @@
+
+body{
+
+}
+    header{
+    background-color:pink;
+    color: blue;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    }
+    nav a{
+        color: blueviolet;
+        display: inline-block;
+        text-decoration:dashed ;
+        margin-left: 10px;
+        font-size: 20px;
+    }
+    logo{
+        margin: 0;
+    }
+        nav a:hover{
+            color: brown;
+        }
+
+    
+
+
+
+img{
+    border-radius: 50%;
+    color: purple;
+    height:300px;
+    margin: 10px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding: 10px;
+    transition: transform 0.3s ease;
+    
+}
+.hero-img:hover{
+    transform: rotate(150deg) scale(0.5) rotate3d(1, 0 ,0, 45 deg);
+}
+
+form{
+    border-radius: 50px;
+    width: 50px;
+    padding: 10px; 
+}
+form input, form textarea{
+    padding: 8px;
+    width: 100px;
+    box-sizing: border-box;
+    border:1px solid #ccc;
+    border-radius: 10px;
+
+}
+button{
+    padding: 5px;
+    width: 50px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.hero{
+    min-height: 50vh;
+    display: flex;
+    justify-content: space-between;
+    max-width: none;
+    
+}
+.hero h1{
+    font-size: large;
+
+}
+.hero a{
+padding: 10px;
+background-color: palegoldenrod;
+text-decoration: none;
+border-radius: 25px;
+
+}
