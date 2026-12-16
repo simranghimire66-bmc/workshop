@@ -79,3 +79,11 @@ text-decoration: none;
 border-radius: 25px;
 
 }
+.error{
+    display: block;
+    color: palevioletred;
+    font-size: 15px;
+}
+#formMsg{
+    color: aqua;
+}

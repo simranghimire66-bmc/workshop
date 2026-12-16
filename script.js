@@ -27,17 +27,35 @@ function Fun(){
 function sendform(){
     event.preventDefault();
     let name=document.getElementById("name").value;
-    console.log(name)
+    // console.log("name:"+name);
     let email=document.getElementById("email").value;
-    console.log(email)
+    console.log("email:"+email);
     let password=document.getElementById("password").value;
-    console.log(password)
+    console.log("password:" +password)
     let age=document.getElementById("age").value;
-    console.log(age)
+    console.log("age:" +age);
     let number=document.getElementById("number".value);
     console.log(number)
+
+    if ("name==="){
+        // alert("enter name")
+        document.getElementById('nameError').innerText="please enter your name"
 }
-function colorchange(){
+if (!email.includes('@')){
+    // alert("enter valid email")
+    Document.getElementById('emailerror').innerText="please enter your email"
+}
+if (password===""){
+    // alert("enter password plz")
+    document.getElementById('passworderror').innerText="please enter your password"
+}
+if(name!==""&& email.includes("@") && password !==""){
+    document.getElementById("formMsg").innerText="thankyou", + name + "!messagesent"
+
+}
+    
+
+
     
 
 }

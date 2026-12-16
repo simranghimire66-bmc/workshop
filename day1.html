@@ -51,18 +51,23 @@
         <form onsubmit="sendform()">
             <label for="">name</label>
             <input type="text"id="name" placeholder="type your name"><br>
+            <span class="Error" id="nameError"></span><br>
             <label for="">email</label>
             <input type="text" id="email" placeholder="write email"><br>
+            <span class="Error" id="Emailerror"></span><br>
             <label for="">password</label>
             <input type="password" id="password"><br>
+            <span class="Error" id="passwordError"></span><br>
             <label for="">age</label>
             <input type="age" id="age"><br>
+            <span class="Error" id="ageError"></span><br>
             <label for="">number</label>
             <input type="number" id="number">
             <label for="message"></label>
             <input type="message" id="message">
             <button> type="summit"</button>
         </form>
+        <p id="formMsg"></p>
         
     </section>
     <button class="hello-btn" onclick="sayHello()">hello</button>
