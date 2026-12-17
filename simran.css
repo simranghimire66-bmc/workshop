@@ -87,3 +87,6 @@ border-radius: 25px;
 #formMsg{
     color: aqua;
 }
+html{
+    scroll-behavior: smooth;
+}
